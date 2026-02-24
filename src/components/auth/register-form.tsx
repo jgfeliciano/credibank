@@ -15,7 +15,6 @@ import {
   CheckCircle2,
   AlertCircle
 } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
 
 import {
   Form,
@@ -135,11 +134,7 @@ export function RegisterForm() {
     return (
       <Card className="w-full max-w-md">
         <CardContent className="p-10 text-center">
-            <motion.div
-              initial={{ scale: 0.5, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              transition={{ type: 'spring', stiffness: 260, damping: 20 }}
-            >
+            <div>
               <CheckCircle2 className="mx-auto h-16 w-16 text-green-500" />
               <h2 className="mt-6 text-2xl font-bold text-foreground">Conta criada com sucesso!</h2>
               <p className="mt-2 text-muted-foreground">
@@ -151,7 +146,7 @@ export function RegisterForm() {
               }}>
                 Criar outra conta
               </Button>
-            </motion.div>
+            </div>
         </CardContent>
       </Card>
     );
